@@ -1,0 +1,2 @@
+# Bitfield contract v1
+Unsigned fields, unique IDs, widths 1–64, total width <= container width (8/16/32/64). Fields ordered from least significant bit upward. Values are decimal strings in snapshots to preserve precision. Unallocated bits are zero. Reject overflow, never silently truncate. Display MSB first; offsets are conceptual, not RAM addresses. Packing uses BigInt. No timing claims. Snapshot schema version 1.
