@@ -1,0 +1,2 @@
+# Agent contract
+Read docs/FOUNDATION.md before changes. Work on feature branches or development, never promote without explicit owner approval. Reuse existing contracts; distinguish simulated and measured data. Update project decisions and PCM integration notes. Do not claim WebForge integration until its API exists.
